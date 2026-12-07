@@ -1,0 +1,20 @@
+{
+  "name": "arm_pytorch_utilities",
+  "package": "arm_pytorch_utilities",
+  "version": "1.0.0",
+  "title": "مكتبة arm_pytorch_utilities — مكتبة arm_pytorch_utilities للغة APL للغة APL",
+  "description": "مكتبة arm_pytorch_utilities للغة APL. كلمات عربية للغة APL تلف حزمة arm_pytorch_utilities.",
+  "entry": "arm_pytorch_utilities_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arm_pytorch_utilities"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arm_pytorch_utilities"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arm_pytorch_utilities"
+}

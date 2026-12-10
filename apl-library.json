@@ -3,7 +3,7 @@
  "package": "arm_pytorch_utilities",
  "version": "1.0.0",
  "title": "مكتبة arm_pytorch_utilities للغة APL",
- "description": "مكتبة arm_pytorch_utilities للغة APL. كلمات عربية للغة APL تلف حزمة arm_pytorch_utilities.",
+ "description": "أدوات مساعدة لـ PyTorch بأسماء عربية: فحص أبعاد المصفوفات، وتحويل القيم المتقطعة إلى نطاقات، وترتيب الأسماء.",
  "entry": "arm_pytorch_utilities_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",

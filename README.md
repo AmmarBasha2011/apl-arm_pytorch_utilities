@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة arm_pytorch_utilities للغة APL
 
 مكتبة arm_pytorch_utilities للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arm_pytorch_utilities`.
